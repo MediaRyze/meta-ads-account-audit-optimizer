@@ -16,6 +16,10 @@ The plugin is independent of Meta. Meta, Facebook and Instagram do not make, spo
 
 Two skills work without your account: the text writer and the A/B test plan. They need only some facts or your product page.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Go through my Facebook ad account and list the mistakes."

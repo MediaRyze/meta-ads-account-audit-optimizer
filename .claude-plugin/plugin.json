@@ -1,7 +1,7 @@
 {
   "name": "meta-ads-account-audit-optimizer",
   "displayName": "Meta Ads Audit & Optimizer - Ryze",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Meta Ads audit for Facebook and Instagram accounts. Analyzes tracking, budgets, creatives and the steps from ad click to purchase, and lists what to fix first with the spend behind it. Also suggests Meta Ads budget changes, drafts ad texts and plans A/B tests. Says when there is too little data for a verdict. Reads Meta Ads data from an MCP connector that you choose or from exported reports. Saving a budget or a paused ad needs your approval.",
   "author": {
     "name": "MediaRyze",
